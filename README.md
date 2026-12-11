@@ -1,174 +1,148 @@
-- 👋 Hi, I’m @Aboudi-NURI
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+::: {align="center"}
+# ABOUDI NURI
 
-<!---
-Aboudi-NURI/Aboudi-NURI is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+### Independent Multidisciplinary Identity
 
-body {
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  line-height: 1.6;
-  background-color: #f5f7fa;
-  color: #333;
-}
+**Management · Arts · Music · Philosophy**
 
-header {
-  background: #1f2937;
-  padding: 1rem 2rem;
-}
+*Beyond titles. Defined by work.*
 
-.navbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  color: #fff;
-}
+[![SoundCloud](https://img.shields.io/badge/SoundCloud-Listen-FF5500?style=for-the-badge&logo=soundcloud&logoColor=white)](https://soundcloud.com/abooody-nory-marley)
+:::
 
-.nav-links {
-  list-style: none;
-  display: flex;
-  gap: 1.5rem;
-}
+------------------------------------------------------------------------
 
-.nav-links a {
-  color: #fff;
-  text-decoration: none;
-  transition: color 0.3s;
-}
+## EN \| About
 
-.nav-links a:hover {
-  color: #00bcd4;
-}
+I am an independent multidisciplinary professional working across
+**management, visual arts, music, and intellectual exploration**.
 
-.hero {
-  background: linear-gradient(135deg, #00bcd4, #2196f3);
-  color: white;
-  text-align: center;
-  padding: 5rem 2rem;
-}
+My work brings together strategic thinking, creative practice, and
+independent projects. Rather than defining my identity through a single
+profession, I work across different disciplines and let the projects,
+ideas, and outcomes speak for themselves.
 
-.hero button {
-  margin-top: 2rem;
-  padding: 0.75rem 1.5rem;
-  background: #fff;
-  color: #2196f3;
-  border: none;
-  border-radius: 5px;
-  cursor: pointer;
-  font-weight: bold;
-}
+### Areas of Practice
 
-.about, .contact {
-  padding: 4rem 2rem;
-  max-width: 800px;
-  margin: auto;
-}
+  -----------------------------------------------------------------------
+  Field                               Focus
+  ----------------------------------- -----------------------------------
+  **Management & Strategy**           Product and project management,
+                                      planning, coordination, event
+                                      organization, and project
+                                      development.
 
-.contact form {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-}
+  **Visual Arts**                     Drawing, photography, visual
+                                      composition, creative direction,
+                                      and visual storytelling.
 
-.contact input, .contact textarea {
-  padding: 0.75rem;
-  border: 1px solid #ccc;
-  border-radius: 5px;
-}
+  **Music & Sound**                   Songwriting, vocals, composition,
+                                      music production, arrangement, and
+                                      artistic direction.
 
-.contact button {
-  background: #2196f3;
-  color: white;
-  padding: 0.75rem;
-  border: none;
-  border-radius: 5px;
-  cursor: pointer;
-}
+  **Intellectual Exploration**        Philosophy, metaphysics, cosmology,
+                                      consciousness, existential
+                                      questions, and symbolic systems.
 
-footer {
-  background: #1f2937;
-  color: white;
-  text-align: center;
-  padding: 1rem;
-  margin-top: 2rem;
-}
+  **Independent Projects**            Creative concepts and projects that
+                                      connect different disciplines.
+  -----------------------------------------------------------------------
 
-@media (max-width: 768px) {
-  .nav-links {
-    flex-direction: column;
-    gap: 1rem;
-  }
-}
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My Awesome Site</title>
-  <link rel="stylesheet" href="styles.css" />
-</head>
-<body>
+### Music
 
-  <header>
-    <nav class="navbar">
-      <div class="logo">⭐ MySite</div>
-      <ul class="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+Music is a central part of my creative practice. Under the name **Aboudi
+Nuri**, I explore different sounds, languages, and approaches across
+reggae, hip-hop, and rap.
 
-  <section id="home" class="hero">
-    <h1>Welcome to My Awesome Website</h1>
-    <p>Built with HTML + CSS + JavaScript 🔨🤖🔧</p>
-    <button onclick="scrollToSection('about')">Learn More</button>
-  </section>
+My work includes **Sudanese dialect rap**, contemporary rap expression,
+and tracks that combine **Arabic and English**.
 
-  <section id="about" class="about">
-    <h2>About This Site</h2>
-    <p>This site is fully responsive, smooth scrolling, and built from scratch.</p>
-  </section>
+**Creative roles** - Lyrics & songwriting - Vocals & performance - Music
+composition - Music production - Musical arrangement - Artistic
+direction
 
-  <section id="contact" class="contact">
-    <h2>Contact Me</h2>
-    <form id="contactForm">
-      <input type="text" placeholder="Your Name" required />
-      <input type="email" placeholder="Your Email" required />
-      <textarea placeholder="Your Message" required></textarea>
-      <button type="submit">Send</button>
-    </form>
-  </section>
+**Selected releases** - DUSAN - Stupid - The TakeOver Mixtape Vol.
+(Freestyle) - Who Are You - Shakespeare - Malaki (ملاكي) - One Sight
 
-  <footer>
-    <p>&copy; 2025 MySite. All rights reserved.</p>
-  </footer>
+[Explore my music on
+SoundCloud](https://soundcloud.com/abooody-nory-marley)
 
-  <script src="script.js"></script>
-</body>
-</html>
-function scrollToSection(id) {
-  document.getElementById(id).scrollIntoView({
-    behavior: 'smooth'
-  });
-}
+### Intellectual Interests
 
-document.getElementById('contactForm').addEventListener('submit', function (e) {
-  e.preventDefault();
-  alert('Thank you for your message! 😄');
-  this.reset();
-});
-📁 styled-website
-├── index.html
-├── styles.css
-└── script.js
+My independent interests include philosophy, metaphysics, cosmology,
+consciousness, existential inquiry, and symbolic systems. These
+interests inform my questions and creative concepts; they are presented
+as areas of exploration, not as academic credentials.
+
+------------------------------------------------------------------------
+
+## AR \| نبذة
+
+أنا شخصية مهنية مستقلة متعددة المجالات، أعمل وأبدع عبر مساحات تجمع بين
+**الإدارة والفنون والموسيقى والاستكشاف الفكري**.
+
+تقوم هويتي على الجمع بين التفكير الاستراتيجي والممارسة الإبداعية وتطوير
+المشاريع المستقلة. ولا أحصر نفسي في مسمى مهني واحد؛ بل أترك للمشاريع
+والأفكار والنتائج أن تعبّر عن طبيعة عملي وتنوع مجالاته.
+
+### مجالات العمل والممارسة
+
+  -----------------------------------------------------------------------
+  المجال                              نطاق العمل
+  ----------------------------------- -----------------------------------
+  **الإدارة والاستراتيجية**           إدارة المنتجات والمشاريع، التخطيط،
+                                      التنسيق، تنظيم الفعاليات، وتطوير
+                                      المشاريع.
+
+  **الفنون البصرية**                  الرسم، التصوير الفوتوغرافي، التكوين
+                                      البصري، التوجيه الإبداعي، والسرد
+                                      البصري.
+
+  **الموسيقى والصوت**                 كتابة الكلمات، الأداء الصوتي،
+                                      التأليف الموسيقي، الإنتاج، التوزيع،
+                                      والتوجيه الفني.
+
+  **الاستكشاف الفكري**                الفلسفة، الميتافيزيقا، علم
+                                      الكونيات، الوعي، الأسئلة الوجودية،
+                                      والأنظمة الرمزية.
+
+  **المشاريع المستقلة**               تطوير أفكار ومشاريع إبداعية تربط
+                                      بين تخصصات ومجالات مختلفة.
+  -----------------------------------------------------------------------
+
+### الموسيقى
+
+تمثل الموسيقى ركناً أساسياً في ممارستي الإبداعية. ومن خلال الاسم الفني
+**Aboudi Nuri** أستكشف أنماطاً وتعبيرات موسيقية متنوعة، تشمل الريغي
+والهيب هوب والراب.
+
+تتضمن أعمالي الراب باللهجة السودانية، والراب المعاصر، وبعض الأعمال التي
+تمزج بين **اللغتين العربية والإنجليزية**.
+
+**أدواري الموسيقية** - كتابة الكلمات والتأليف الغنائي - الغناء والأداء
+الصوتي - التأليف الموسيقي - الإنتاج الموسيقي - التوزيع الموسيقي -
+التوجيه الفني
+
+**نماذج من الأعمال المنشورة** - DUSAN - Stupid - The TakeOver Mixtape
+Vol. (Freestyle) - Who Are You - Shakespeare - Malaki (ملاكي) - One
+Sight
+
+[استمع إلى أعمالي على
+SoundCloud](https://soundcloud.com/abooody-nory-marley)
+
+### الاهتمامات الفكرية
+
+تشمل اهتماماتي المستقلة الفلسفة والميتافيزيقا وعلم الكونيات والوعي
+والأسئلة الوجودية والأنظمة الرمزية. وهي مجالات للاستكشاف والتأمل الفكري،
+وليست ادعاءً لصفة أكاديمية أو تخصص بحثي رسمي.
+
+------------------------------------------------------------------------
+
+## Connect
+
+::: {align="center"}
+[![SoundCloud](https://img.shields.io/badge/SoundCloud-Aboudi_Nuri-FF5500?style=flat-square&logo=soundcloud&logoColor=white)](https://soundcloud.com/abooody-nory-marley)
+
+**Independent thinking · Multidisciplinary creation · Continuous
+exploration**
+:::
